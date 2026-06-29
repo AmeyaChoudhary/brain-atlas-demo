@@ -1,0 +1,398 @@
+[
+  {
+    "id": "somatosensory",
+    "label": "Somatosensory",
+    "bodyAxis": true,
+    "desc": "Bodily sensation on the skin or in the body wall — touch, temperature, position, or pain.",
+    "children": [
+      {
+        "id": "tactile",
+        "label": "Tactile",
+        "children": [
+          {
+            "id": "tingling",
+            "label": "Tingling / paresthesia"
+          },
+          {
+            "id": "pressure",
+            "label": "Pressure"
+          },
+          {
+            "id": "numbness",
+            "label": "Numbness"
+          }
+        ]
+      },
+      {
+        "id": "thermal",
+        "label": "Thermal",
+        "children": [
+          {
+            "id": "warmth",
+            "label": "Warmth"
+          },
+          {
+            "id": "coldness",
+            "label": "Coldness"
+          }
+        ]
+      },
+      {
+        "id": "proprioceptive",
+        "label": "Proprioceptive",
+        "children": [
+          {
+            "id": "body_position",
+            "label": "Body position"
+          },
+          {
+            "id": "movement_sensation",
+            "label": "Movement sensation"
+          }
+        ]
+      },
+      {
+        "id": "pain_discomfort",
+        "label": "Pain / discomfort"
+      }
+    ]
+  },
+  {
+    "id": "visual",
+    "label": "Visual",
+    "desc": "Elementary or complex visual experiences elicited without external visual input.",
+    "children": [
+      {
+        "id": "simple",
+        "label": "Simple",
+        "children": [
+          {
+            "id": "phosphene",
+            "label": "Phosphene"
+          },
+          {
+            "id": "brightness",
+            "label": "Brightness change"
+          },
+          {
+            "id": "color",
+            "label": "Color"
+          }
+        ]
+      },
+      {
+        "id": "complex",
+        "label": "Complex",
+        "children": [
+          {
+            "id": "object_distortion",
+            "label": "Object distortion"
+          },
+          {
+            "id": "face_distortion",
+            "label": "Face distortion"
+          },
+          {
+            "id": "motion",
+            "label": "Illusory motion"
+          },
+          {
+            "id": "spatial_distortion",
+            "label": "Spatial distortion"
+          },
+          {
+            "id": "scene_like",
+            "label": "Scene-like experience"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "language",
+    "label": "Language",
+    "desc": "Disruption or alteration of speech production, naming, comprehension, or reading.",
+    "children": [
+      {
+        "id": "speech_arrest",
+        "label": "Speech arrest"
+      },
+      {
+        "id": "naming_disruption",
+        "label": "Naming disruption"
+      },
+      {
+        "id": "comprehension_disruption",
+        "label": "Comprehension disruption"
+      },
+      {
+        "id": "reading_disruption",
+        "label": "Reading disruption"
+      },
+      {
+        "id": "articulation_slurring",
+        "label": "Articulation / slurring"
+      },
+      {
+        "id": "word_finding",
+        "label": "Word-finding difficulty"
+      }
+    ]
+  },
+  {
+    "id": "interoceptive",
+    "label": "Interoceptive / autonomic",
+    "bodyAxis": true,
+    "desc": "Sensations referred to the viscera or internal bodily state, and autonomic arousal.",
+    "children": [
+      {
+        "id": "thermal_visceral",
+        "label": "Warmth / coldness (visceral)"
+      },
+      {
+        "id": "breathing",
+        "label": "Breathing sensation"
+      },
+      {
+        "id": "heart_chest",
+        "label": "Heart / chest sensation"
+      },
+      {
+        "id": "stomach",
+        "label": "Stomach sensation"
+      },
+      {
+        "id": "nausea",
+        "label": "Nausea-like sensation"
+      },
+      {
+        "id": "visceral_pressure",
+        "label": "Visceral pressure"
+      },
+      {
+        "id": "bodily_arousal",
+        "label": "Bodily arousal"
+      }
+    ]
+  },
+  {
+    "id": "affective",
+    "label": "Affective / motivational",
+    "desc": "Changes in emotional state, valence, fear, calm, drive, or perseverance.",
+    "children": [
+      {
+        "id": "positive_valence",
+        "label": "Positive valence"
+      },
+      {
+        "id": "negative_valence",
+        "label": "Negative valence"
+      },
+      {
+        "id": "fear_anxiety",
+        "label": "Fear / anxiety-like"
+      },
+      {
+        "id": "calmness",
+        "label": "Calmness"
+      },
+      {
+        "id": "drive_motivation",
+        "label": "Drive / motivation"
+      },
+      {
+        "id": "will_perseverance",
+        "label": "Will / effort / perseverance-like"
+      }
+    ]
+  },
+  {
+    "id": "memory",
+    "label": "Memory / cognitive",
+    "desc": "Memory recall, familiarity, attention, thought, time perception, or task disruption.",
+    "children": [
+      {
+        "id": "memory_recall",
+        "label": "Memory recall"
+      },
+      {
+        "id": "familiarity",
+        "label": "Familiarity / déjà vu"
+      },
+      {
+        "id": "attention_disruption",
+        "label": "Attention disruption"
+      },
+      {
+        "id": "thought_disruption",
+        "label": "Thought disruption"
+      },
+      {
+        "id": "time_perception",
+        "label": "Time / perception disruption"
+      },
+      {
+        "id": "executive_disruption",
+        "label": "Executive / task disruption"
+      }
+    ]
+  },
+  {
+    "id": "self",
+    "label": "Self / embodiment",
+    "desc": "Alterations in body ownership, agency, self-location, perspective, or detachment.",
+    "children": [
+      {
+        "id": "body_ownership",
+        "label": "Body ownership"
+      },
+      {
+        "id": "agency",
+        "label": "Agency"
+      },
+      {
+        "id": "self_location",
+        "label": "Self-location"
+      },
+      {
+        "id": "perspective",
+        "label": "Perspective"
+      },
+      {
+        "id": "detachment",
+        "label": "Detachment-like experience"
+      },
+      {
+        "id": "altered_body_world",
+        "label": "Altered body / world relation"
+      }
+    ]
+  },
+  {
+    "id": "motor",
+    "label": "Motor",
+    "bodyAxis": true,
+    "desc": "Elicited movement, twitches, urges to move, or motor inhibition.",
+    "children": [
+      {
+        "id": "twitch",
+        "label": "Twitch"
+      },
+      {
+        "id": "movement",
+        "label": "Overt movement"
+      },
+      {
+        "id": "speech_motor",
+        "label": "Speech motor effect"
+      },
+      {
+        "id": "urge_to_move",
+        "label": "Urge to move"
+      },
+      {
+        "id": "motor_inhibition",
+        "label": "Motor inhibition"
+      }
+    ]
+  },
+  {
+    "id": "auditory",
+    "label": "Auditory",
+    "desc": "Elicited sounds, tones, voice-like percepts, or auditory distortions.",
+    "children": [
+      {
+        "id": "sound",
+        "label": "Sound"
+      },
+      {
+        "id": "tone",
+        "label": "Tone"
+      },
+      {
+        "id": "voice_like",
+        "label": "Voice-like"
+      },
+      {
+        "id": "auditory_distortion",
+        "label": "Auditory distortion"
+      }
+    ]
+  },
+  {
+    "id": "olfactory_gustatory",
+    "label": "Olfactory / gustatory",
+    "desc": "Elicited smells, tastes, or flavor-like experiences.",
+    "children": [
+      {
+        "id": "smell",
+        "label": "Smell"
+      },
+      {
+        "id": "taste",
+        "label": "Taste"
+      },
+      {
+        "id": "flavor_like",
+        "label": "Flavor-like"
+      }
+    ]
+  },
+  {
+    "id": "vestibular",
+    "label": "Vestibular",
+    "desc": "Sensations of rotation, floating, acceleration, or imbalance.",
+    "children": [
+      {
+        "id": "rotation",
+        "label": "Rotation"
+      },
+      {
+        "id": "floating",
+        "label": "Floating"
+      },
+      {
+        "id": "acceleration",
+        "label": "Acceleration"
+      },
+      {
+        "id": "balance",
+        "label": "Balance sensation"
+      }
+    ]
+  },
+  {
+    "id": "null",
+    "label": "Null / uncertain",
+    "desc": "Non-effect / unclear outcomes — first-class denominators.",
+    "children": [
+      {
+        "id": "clean_null",
+        "label": "Clean null"
+      },
+      {
+        "id": "uncertain_report",
+        "label": "Uncertain report"
+      },
+      {
+        "id": "not_assessable",
+        "label": "Not assessable"
+      },
+      {
+        "id": "excluded",
+        "label": "Excluded"
+      }
+    ]
+  },
+  {
+    "id": "other",
+    "label": "Other",
+    "desc": "Reported effects that do not fit the defined families.",
+    "children": [
+      {
+        "id": "unclassified",
+        "label": "Unclassified"
+      }
+    ]
+  }
+]

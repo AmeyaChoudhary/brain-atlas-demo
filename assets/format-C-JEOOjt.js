@@ -1,0 +1,1 @@
+function e(e,t,n=1){return t?`${(e/t*100).toFixed(n)}%`:`—`}function t(e){return e==null||Number.isNaN(e)?`—`:e.toLocaleString(`en-US`)}function n(e,t=1){return e==null||Number.isNaN(e)?`—`:e.toFixed(t)}function r(e,t,n,r=0){return`${e.toFixed(r)}, ${t.toFixed(r)}, ${n.toFixed(r)}`}function i(e){return e?e.replace(/_/g,` `):`—`}export{e as a,i,n,t as r,r as t};

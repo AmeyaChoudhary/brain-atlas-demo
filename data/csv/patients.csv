@@ -1,0 +1,49 @@
+patient_id,age_bin,sex,handedness,implant_type_summary,epilepsy_lateralization,seizure_onset_zone_summary,data_access_level,tractography_available,rsfmri_available,cohort
+SYNTH_PATIENT_001,60-69,M,right,sEEG + strips,right,insular (synthetic),controlled,false,true,S23
+SYNTH_PATIENT_002,60-69,F,right,sEEG depth,right,mesial temporal (synthetic),protected,false,true,S11
+SYNTH_PATIENT_003,10-19,other,right,ECoG grid + strips,left,mesial temporal (synthetic),controlled,false,false,S12
+SYNTH_PATIENT_004,30-39,M,right,ECoG grid + strips,right,lateral temporal (synthetic),controlled,false,true,S20
+SYNTH_PATIENT_005,10-19,M,right,mixed grid + depth,left,mesial temporal (synthetic),public_derived,true,false,S24
+SYNTH_PATIENT_006,20-29,F,right,ECoG grid + strips,left,insular (synthetic),public_derived,false,false,S22
+SYNTH_PATIENT_007,50-59,F,right,sEEG + strips,right,insular (synthetic),controlled,true,false,S12
+SYNTH_PATIENT_008,40-49,F,left,sEEG depth,right,mesial temporal (synthetic),public_derived,false,false,S19
+SYNTH_PATIENT_009,10-19,F,right,sEEG depth,bilateral,lateral temporal (synthetic),controlled,false,false,S22
+SYNTH_PATIENT_010,60-69,M,right,ECoG grid + strips,right,frontal (synthetic),protected,false,true,S13
+SYNTH_PATIENT_011,50-59,M,right,sEEG depth,right,mesial temporal (synthetic),controlled,false,false,S15
+SYNTH_PATIENT_012,30-39,F,right,ECoG grid + strips,left,lateral temporal (synthetic),protected,true,false,S22
+SYNTH_PATIENT_013,60-69,M,right,ECoG grid + strips,right,frontal (synthetic),controlled,false,true,S20
+SYNTH_PATIENT_014,20-29,M,left,mixed grid + depth,left,mesial temporal (synthetic),controlled,true,true,S17
+SYNTH_PATIENT_015,40-49,M,right,ECoG grid + strips,right,mesial temporal (synthetic),protected,true,true,S24
+SYNTH_PATIENT_016,40-49,F,left,sEEG depth,right,insular (synthetic),public_derived,true,true,S15
+SYNTH_PATIENT_017,40-49,M,left,sEEG depth,right,lateral temporal (synthetic),controlled,false,false,S08
+SYNTH_PATIENT_018,40-49,F,right,sEEG depth,none,extratemporal (synthetic),controlled,true,true,S21
+SYNTH_PATIENT_019,10-19,M,right,mixed grid + depth,right,insular (synthetic),public_derived,true,false,S23
+SYNTH_PATIENT_020,50-59,F,right,sEEG depth,bilateral,frontal (synthetic),public_derived,true,true,S11
+SYNTH_PATIENT_021,60-69,F,right,sEEG + strips,right,insular (synthetic),controlled,true,true,S24
+SYNTH_PATIENT_022,50-59,M,left,ECoG grid + strips,left,lateral temporal (synthetic),public_derived,false,false,S26
+SYNTH_PATIENT_023,10-19,F,right,mixed grid + depth,bilateral,lateral temporal (synthetic),public_derived,false,true,S17
+SYNTH_PATIENT_024,10-19,M,left,ECoG grid + strips,left,mesial temporal (synthetic),controlled,false,true,S12
+SYNTH_PATIENT_025,40-49,F,right,sEEG + strips,left,insular (synthetic),public_derived,true,false,S11
+SYNTH_PATIENT_026,40-49,M,right,ECoG grid + strips,none,extratemporal (synthetic),public_derived,true,true,S19
+SYNTH_PATIENT_027,10-19,M,right,mixed grid + depth,left,lateral temporal (synthetic),protected,false,false,S26
+SYNTH_PATIENT_028,30-39,F,right,sEEG + strips,right,frontal (synthetic),controlled,true,false,S22
+SYNTH_PATIENT_029,60-69,M,right,ECoG grid + strips,right,insular (synthetic),controlled,true,true,S17
+SYNTH_PATIENT_030,30-39,F,right,sEEG + strips,left,insular (synthetic),controlled,false,true,S10
+SYNTH_PATIENT_031,50-59,F,right,mixed grid + depth,none,extratemporal (synthetic),public_derived,false,false,S14
+SYNTH_PATIENT_032,10-19,F,ambidextrous,ECoG grid + strips,bilateral,frontal (synthetic),public_derived,false,true,S08
+SYNTH_PATIENT_033,60-69,M,right,ECoG grid + strips,left,frontal (synthetic),public_derived,false,false,S20
+SYNTH_PATIENT_034,10-19,F,right,mixed grid + depth,left,frontal (synthetic),controlled,true,true,S11
+SYNTH_PATIENT_035,50-59,F,right,mixed grid + depth,left,frontal (synthetic),controlled,false,false,S18
+SYNTH_PATIENT_036,60-69,F,right,sEEG + strips,left,mesial temporal (synthetic),controlled,false,true,S17
+SYNTH_PATIENT_037,20-29,F,unknown,mixed grid + depth,left,mesial temporal (synthetic),public_derived,false,false,S21
+SYNTH_PATIENT_038,30-39,F,right,ECoG grid + strips,right,mesial temporal (synthetic),public_derived,false,false,S25
+SYNTH_PATIENT_039,20-29,M,ambidextrous,sEEG + strips,bilateral,mesial temporal (synthetic),controlled,false,false,S11
+SYNTH_PATIENT_040,40-49,M,right,ECoG grid + strips,left,insular (synthetic),public_derived,true,true,S15
+SYNTH_PATIENT_041,10-19,M,right,mixed grid + depth,none,extratemporal (synthetic),public_derived,false,false,S24
+SYNTH_PATIENT_042,60-69,F,right,mixed grid + depth,bilateral,lateral temporal (synthetic),public_derived,false,false,S14
+SYNTH_PATIENT_043,30-39,F,right,mixed grid + depth,bilateral,lateral temporal (synthetic),public_derived,false,true,S17
+SYNTH_PATIENT_044,30-39,M,right,sEEG depth,bilateral,mesial temporal (synthetic),controlled,false,true,S16
+SYNTH_PATIENT_045,30-39,M,right,sEEG + strips,right,insular (synthetic),controlled,true,false,S22
+SYNTH_PATIENT_046,60-69,F,right,sEEG + strips,bilateral,lateral temporal (synthetic),controlled,false,false,S24
+SYNTH_PATIENT_047,20-29,M,unknown,ECoG grid + strips,right,insular (synthetic),protected,true,true,S20
+SYNTH_PATIENT_048,40-49,F,right,ECoG grid + strips,right,mesial temporal (synthetic),public_derived,false,true,S09
